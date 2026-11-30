@@ -56,6 +56,8 @@ World.Dialogue[English][24] = Dialogue.new({
 
 World.Dialogue[English][25] = Dialogue.new({
 	Text.new("Hey, Varisa.",Lassie),
+	Text.new("Hey.",Varisa),
+	Text.new("What are you baking?",Varisa),
 },1)
 
 -- Wilkie Park
