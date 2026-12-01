@@ -58,12 +58,31 @@ World.Dialogue[English][25] = Dialogue.new({
 	Text.new("Hey, Varisa.",Lassie),
 	Text.new("Hey.",Varisa),
 	Text.new("What are you baking?",Varisa),
+	Text.new("Brownies.",Lassie),
+	Text.new("Are you all done with your band rehearsal?",Lassie),
+	Text.new("Yeah.",Varisa),
+	Text.new("Great, would you and Rachel help me?",Lassie),
+},1,nil,{{text = "Sure.", next = 26},{text = "No, thank you.", next = 27}})
+
+
+World.Dialogue[English][26] = Dialogue.new({
+	Text.new("Sure.",Varisa),
+	Text.new("Wonderful.",Lassie,nil,function ()
+		Story.set("Lassie_Baking_1",true)
+	end),
 },1)
+
+World.Dialogue[English][27] = Dialogue.new({
+	Text.new("No, thank you.",Varisa),
+	Text.new("Well, at least Rachel can help.",Lassie),
+	Text.new("See you around.",Lassie),
+},1)
+
 
 -- Wilkie Park
 -- Fredrick Park
 
-World.Dialogue[English][26] = Dialogue.new({
+World.Dialogue[English][28] = Dialogue.new({
 	Text.new("Hello Varisa.",Wilkie),
 	Text.new("Hello I guess.",Fredrick),
 	Text.new("Hello.",Varisa),
