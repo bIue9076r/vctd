@@ -29,6 +29,8 @@ World.Dialogue[English][29] = Dialogue.new({
 	Text.new("Hey, Varisa.",Jami),
 	Text.new("Hey.",Varisa),
 	Text.new("Would you two like your horoscopes?",Ella),
+	Text.new("I thought we were stargazing?",Jami),
+	Text.new("We are.",Ella),
 },1)
 
 -- Late Night TV
