@@ -33,9 +33,18 @@ World.Dialogue[English][29] = Dialogue.new({
 	Text.new("We are.",Ella),
 	Text.new("Let me point it at something.",Ella),
 	Text.new("Could you point it at Saturn?",Jami),
-	Text.new("This is so cool.",Varisa),
+	Text.new("Sure.",Ella),
+	Text.new("When you find it, tell me what angle you're at.",Jami),
+	Text.new("This is so cool.",Varisa,nil,function ()
+		-- Ella likes you now
+		-- Story:Set()
+	end),
 	Text.new("I know, you should join us next time.",Ella),
 	Text.new("...",Varisa),
 },1)
 
 -- Late Night TV
+
+World.Dialogue[English][30] = Dialogue.new({
+	
+},1)
