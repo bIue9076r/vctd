@@ -1,7 +1,7 @@
 -- Mollie Park
 
 World.Dialogue[English][31] = Dialogue.new({
-	Text.new("What?",Mollie),
+	Text.new("What is it?",Mollie),
 	Text.new("Why can't you just enjoy your summer?",Mollie),
 	Text.new("What are you doing at the playground then?",Varisa),
 	Text.new("The same reason you are.",Mollie),
@@ -21,10 +21,29 @@ World.Dialogue[English][31] = Dialogue.new({
 
 World.Dialogue[English][32] = Dialogue.new({
 	Text.new("I guess.",Varisa),
+	Text.new("Wonderful.",Mollie),
+	Text.new("Alright, I want you to make them miserable.",Mollie),
+	Text.new("How?",Varisa),
+	Text.new("Throw dirt at his house.",Mollie),
+	Text.new("How is this payback again?",Varisa),
+	Text.new("Hmm.",Mollie),
+	Text.new("Well, they have history at summer school today.",Mollie),
+	Text.new("Ella's out somewhere too.",Mollie),
+	Text.new("Sneak into his house and break stuff.",Mollie),
+	Text.new("Sneak into his house how?",Varisa),
+	Text.new("Sean keeps the spare key right under the door.",Mollie),
+	Text.new("Surely there is a better way to do this?",Varisa),
+	Text.new("Probably.",Mollie),
+	Text.new("Great, now get on with it, twerp",Mollie,nil,function()
+		Story.set("Mollie_Breakup_1",true)
+	end),
+	Text.new("You done, twerp?",Mollie),
 },1)
 
 World.Dialogue[English][33] = Dialogue.new({
 	Text.new("No.",Varisa),
+	Text.new("Suit yourself, twerp.",Mollie),
+	Text.new("...",Mollie),
 },1)
 
 World.Dialogue[English][34] = Dialogue.new({
