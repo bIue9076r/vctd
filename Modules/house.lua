@@ -134,7 +134,7 @@ function House.new()
 		tbl.isKiller = t[pop(Killers)]
 	end
 	
-	tbl.isOpen = Families.isOpen[tbl.HouseHold] or false
+	tbl.isOpen = Families.isOpen[tbl.HouseHold] or true--false
 	
 	return tbl
 end

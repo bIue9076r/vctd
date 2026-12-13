@@ -529,7 +529,39 @@ end)
 -- Offered by: Zach
 -- How to complete: Help Zach fetch supplies from his shed
 Story.setBeat("Zach_Gardening_1", function(npc)
-	
+	-- Quest Start
+	for i = 1, 10 do
+		local I = Families.HouseMap[i]
+		if House.house[i].HouseHold == 3 then
+			House.house[i].isOpen = true
+			for i,v in pairs(World.Map[I + 1].npcs) do
+				-- Unhide Pot
+				if v.f == "Pot_Day_1" then
+					v.g = 0
+				end
+			end
+		end
+	end
+end)
+
+Story.setBeat("Zach_Gardening_2", function(npc)
+	-- Get Flower Pot
+	npc.g = 1
+end)
+
+Story.setBeat("Zach_Gardening_3", function(npc)
+	-- Quest End
+	for i = 1, 10 do
+		local I = Families.HouseMap[i]
+		if House.house[i].HouseHold == 3 then
+			House.house[i].isOpen = false
+		end
+	end
+end)
+
+Story.setBeat("Zach_Gardening_4", function(npc)
+	-- Quest End + Item
+	-- give flower
 end)
 
 -- Quest: True Crime with Vivian

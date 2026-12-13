@@ -9,7 +9,9 @@ function addKarinaOut1(Map)
 end
 
 function addKarinaIn1(Map)
+	World.Map[Map]:addNpc(Npc.new(1.8,6.9,ERROBJ,-24,1,function()
 	
+	end,"Pot_Day_1"))
 end
 
 function addKarinaIn2(Map)

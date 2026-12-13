@@ -44,7 +44,7 @@ World.Dialogue[English][3] = Dialogue.new({
 
 World.Dialogue[English][4] = Dialogue.new({
 	Text.new("Well, that's alright. You gotta have fun while you're not in college yet.",Zoey, nil, function(npc)
-		npc.i = 4
+		npc.i = 5
 	end),
 },1)
 
@@ -122,8 +122,26 @@ World.Dialogue[English][14] = Dialogue.new({
 
 World.Dialogue[English][15] = Dialogue.new({
 	Text.new("Sure.",Varisa),
-	Text.new("Great, i'll wait here.",Zach),
-	-- Zach Quest
+	Text.new("Great, i'll wait here.",Zach,nil,function ()
+		-- Zach Quest
+		Story.set("Zach_Gardening_1",true)
+	end),
+	Text.new("...",Zach),
+},1)
+
+World.Dialogue[English][38] = Dialogue.new({
+	Text.new("Here it is.",Varisa),
+	Text.new("Thank you so much.",Zach,nil,function ()
+		Story.set("Zach_Gardening_3",true)
+	end),
+	Text.new("What was your name again?",Zach),
+	Text.new("Varisa.",Varisa),
+	Text.new("Thank you so much Varisa.",Zach),
+	Text.new("Here, I want you to have this.",Zach, nil, function()
+		Story.set("Zach_Gardening_4",true)
+	end),
+	Text.new("Thank you.",Varisa),
+	Text.new("My pleasure.",Zach),
 },1)
 
 World.Dialogue[English][16] = Dialogue.new({
