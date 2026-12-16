@@ -19,7 +19,39 @@ World.Dialogue[English][1] = Dialogue.new({
 	Text.new("A birthday party.",Tracey),
 	Text.new("Really?",Varisa),
 	Text.new("A gig is a gig.",Varisa),
-	Text.new("We'll be here when you're ready to practice.",Rachel),
+	Text.new("We'll be here when you're ready to practice.",Rachel,nil,function(npc)
+		npc.i = 41
+	end),
+},1)
+
+World.Dialogue[English][41] = Dialogue.new({
+	Text.new("Are you ready?",Rachel),
+},1,nil,{{text = "Yes.", next = 7},{text = "No.", next = 8}})
+
+World.Dialogue[English][42] = Dialogue.new({
+	Text.new("Yes.",Varisa,nil,function(npc)
+		Story.set("Band_Practice")
+	end),
+},1)
+
+World.Dialogue[English][43] = Dialogue.new({
+	Text.new("No.",Varisa),
+	Text.new("We can still wait.",Tracey,nil,function(npc)
+		npc.i = 41
+	end),
+},1)
+
+World.Dialogue[English][43] = Dialogue.new({
+	Text.new("Great practice guys.",Varisa),
+	Text.new("Yeah, we totally have that show.",Rachel),
+	Text.new("Woohoo.",Tracey),
+	Text.new("I'll probably head back soon.",Rachel),
+	Text.new("I heard my mom said she was making brownies.",Rachel),
+	Text.new("Woah, I want some.",Tracey),
+	Text.new("You guys should come by later.",Rachel),
+	Text.new("Sure.",Tracey),
+	Text.new("I'll be out for a bit.",Varisa),
+	Text.new("See you guys around.",Varisa),
 },1)
 
 World.Dialogue[English][2] = Dialogue.new({
@@ -95,11 +127,24 @@ World.Dialogue[English][11] = Dialogue.new({
 	Text.new("Can I join.",Varisa,nil,function()
 		Story.set("Fredrick_Exercise_1",true)
 	end),
+	Text.new("Knock yourself out.",Fredrick),
+	Text.new("Do a couple jumps with it.",Fredrick),
 },1)
 
 World.Dialogue[English][12] = Dialogue.new({
 	Text.new("Okay.",Varisa),
 	Text.new("You don't have to stay.",Fredrick),
+},1)
+
+World.Dialogue[English][39] = Dialogue.new({
+	Text.new("Was that good enough?",Varisa),
+	Text.new("Precicely.",Fredrick),
+	Text.new("Okay.",Varisa),
+	Text.new("You can keep the jump rope.",Fredrick,nil,function()
+		Story.set("Fredrick_Exercise_3",true)
+	end),
+	Text.new("Oh thanks.",Varisa),
+	Text.new("No worries.",Fredrick),
 },1)
 
 -- Sean / Ella park

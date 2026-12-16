@@ -70,6 +70,20 @@ World.Dialogue[English][26] = Dialogue.new({
 	Text.new("Wonderful.",Lassie,nil,function ()
 		Story.set("Lassie_Baking_1",true)
 	end),
+	Text.new("I need you to get milk.",Lassie),
+},1)
+
+World.Dialogue[English][40] = Dialogue.new({
+	Text.new("Thanks so much.",Lassie),
+	Text.new("No problem.",Varisa),
+	Text.new("Unlike a certain person.",Lassie),
+	Text.new("Come back later.",Lassie),
+	Text.new("I'll give you Rachel's brownies.",Lassie),
+	Text.new("Then you can decide how you want to share.",Lassie),
+	Text.new("Sure, but you do know i'll split it?",Varisa),
+	Text.new("Why would you not share with your girlfriend?",Lassie),
+	Text.new("But at least Rachel has to wait a bit.",Lassie),
+	Text.new("...",Lassie),
 },1)
 
 World.Dialogue[English][27] = Dialogue.new({
@@ -78,6 +92,15 @@ World.Dialogue[English][27] = Dialogue.new({
 	Text.new("See you around.",Lassie),
 },1)
 
+World.Dialogue[English][41] = Dialogue.new({
+	Text.new("Hey babe.",Rachel),
+	Text.new("I hope my mom isn't too mad at me.",Rachel),
+	Text.new("I'm not going to help.",Rachel),
+	Text.new("Damn.",Varisa),
+	Text.new("You can watch tv me with me if you want.",Rachel),
+	Text.new("If not i'll see you tommorow after work.",Rachel),
+	Text.new("...",Rachel),
+},1)
 
 -- Wilkie Park
 -- Fredrick Park

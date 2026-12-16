@@ -102,6 +102,14 @@ Story.setBeat("Rachel_Guitar_2",function(npc)
 	end
 end)
 
+Story.setBeat("Band_Practice",function(npc)
+	for i,v in pairs(World.Map[I + 2].npcs) do
+		if v.f == "Rachel" or v.f == "Tracey" then
+			v.i = 43
+		end
+	end
+end)
+
 -- Quest: Spying for Mollie
 -- Offered by: Mollie 
 -- How to complete: Find something in Sean's house
