@@ -77,3 +77,4 @@ World.Dialogue[English][37] = Dialogue.new({
 -- 38 reserved
 -- 39 reserved
 -- 40 reserved
+-- 41 reserved
