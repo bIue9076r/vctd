@@ -59,19 +59,19 @@ World.Dialogue[English][34] = Dialogue.new({
 -- Lassie Baking
 
 World.Dialogue[English][35] = Dialogue.new({
-	
+	Text.new("...",Varisa),
 },1)
 
 -- Zoey's Package
 
 World.Dialogue[English][36] = Dialogue.new({
-	
+	Text.new("...",Varisa),
 },1)
 
 -- Jami's Experiment
 
 World.Dialogue[English][37] = Dialogue.new({
-	
+	Text.new("...",Varisa),
 },1)
 
 -- 38 reserved
