@@ -33,7 +33,7 @@ World.Dialogue[English][22] = Dialogue.new({
 
 World.Dialogue[English][23] = Dialogue.new({
 	Text.new("Take this check.",Brian,nil,function()
-		-- Story.set("Brian_Flyer_3",true)
+		Story.set("Brian_Flyer_3",true)
 	end),
 	Text.new("...",Brian),
 },1)

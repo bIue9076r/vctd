@@ -2,6 +2,12 @@ World.Dialogue[English][-30] = Dialogue.new({
 	Text.new("...",Varisa),
 },1)
 
+World.Dialogue[English][-25] = Dialogue.new({
+	Text.new("Put a flyer.",Varisa,nil,function(npc)
+		Story.set("Brian_Flyer_2",true,nil,true)
+	end),
+},1)
+
 World.Dialogue[English][-24] = Dialogue.new({
 	Text.new("It's the flower pot.",Varisa,nil,function(npc)
 		Story.set("Zach_Gardening_2",true,npc)
