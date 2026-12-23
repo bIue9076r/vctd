@@ -71,11 +71,18 @@ World.Dialogue[English][36] = Dialogue.new({
 -- Jami's Experiment
 
 World.Dialogue[English][37] = Dialogue.new({
+	Text.new("Who's package is that?",Jami),
+},1)
+
+World.Dialogue[English][43] = Dialogue.new({
+	Text.new("Who's package was that?",Jami),
+},1)
+
+World.Dialogue[English][44] = Dialogue.new({
+	Text.new("Who's package was that?",Jami),
+},1)
+
+World.Dialogue[English][45] = Dialogue.new({
 	Text.new("...",Varisa),
 },1)
 
--- 38 reserved
--- 39 reserved
--- 40 reserved
--- 41 reserved
--- 42 reserved
