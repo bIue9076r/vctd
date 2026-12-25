@@ -72,17 +72,37 @@ World.Dialogue[English][36] = Dialogue.new({
 
 World.Dialogue[English][37] = Dialogue.new({
 	Text.new("Who's package is that?",Jami),
+	Text.new("I have no idea.",Varisa, nil, function(npc)
+		npc.i = 45
+	end),
 },1)
 
 World.Dialogue[English][43] = Dialogue.new({
-	Text.new("Who's package was that?",Jami),
+	Text.new("Who's package is that?",Jami),
+	Text.new("It's Zoey's package.",Varisa, nil, function(npc)
+		npc.i = 45
+	end),
 },1)
 
 World.Dialogue[English][44] = Dialogue.new({
 	Text.new("Who's package was that?",Jami),
+	Text.new("It's Zoey's package.",Varisa, nil, function(npc)
+		npc.i = 45
+	end),
 },1)
 
 World.Dialogue[English][45] = Dialogue.new({
-	Text.new("...",Varisa),
+	Text.new("Anyways,",Jami),
+	Text.new("Do you want to help me with an experiment?",Jami),
+},1,nil,{{text = "Sure.", next = 46},{text = "No.", next = 47}})
+
+World.Dialogue[English][46] = Dialogue.new({
+	Text.new("Sure.",Varisa),
+	Text.new("Wonderful.",Jami),
 },1)
 
+World.Dialogue[English][47] = Dialogue.new({
+	Text.new("No.",Varisa),
+	Text.new("Okay.",Jami),
+	Text.new("I'll see you around then.",Jami),
+},1)
