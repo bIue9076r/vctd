@@ -65,6 +65,19 @@ World.Dialogue[English][35] = Dialogue.new({
 -- Zoey's Package
 
 World.Dialogue[English][36] = Dialogue.new({
+	Text.new("Hey Varisa.",Zoey),
+	Text.new("...",Varisa),
+},1)
+
+World.Dialogue[English][48] = Dialogue.new({
+	Text.new("...",Varisa),
+},1)
+
+World.Dialogue[English][49] = Dialogue.new({
+	Text.new("...",Varisa),
+},1)
+
+World.Dialogue[English][50] = Dialogue.new({
 	Text.new("...",Varisa),
 },1)
 
