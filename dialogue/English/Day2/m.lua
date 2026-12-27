@@ -66,15 +66,16 @@ World.Dialogue[English][35] = Dialogue.new({
 
 World.Dialogue[English][36] = Dialogue.new({
 	Text.new("Hey Varisa.",Zoey),
-	Text.new("...",Varisa),
-},1)
+	Text.new("Hey.",Varisa),
+	Text.new("Can I ask for a favor?",Zoey),
+},1,nil,{{text = "Sure.", next = 48},{text = "No.", next = 49}})
 
 World.Dialogue[English][48] = Dialogue.new({
-	Text.new("...",Varisa),
+	Text.new("Sure.",Varisa),
 },1)
 
 World.Dialogue[English][49] = Dialogue.new({
-	Text.new("...",Varisa),
+	Text.new("No.",Varisa),
 },1)
 
 World.Dialogue[English][50] = Dialogue.new({
