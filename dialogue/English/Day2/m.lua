@@ -67,19 +67,36 @@ World.Dialogue[English][35] = Dialogue.new({
 World.Dialogue[English][36] = Dialogue.new({
 	Text.new("Hey Varisa.",Zoey),
 	Text.new("Hey.",Varisa),
-	Text.new("Can I ask for a favor?",Zoey),
+	Text.new("I ordered something of a catalog.",Zoey),
+	Text.new("I checked with them",Zoey),
+	Text.new("And they said its been delivered.",Zoey),
+	Text.new("So can I ask for a favor?",Zoey),
 },1,nil,{{text = "Sure.", next = 48},{text = "No.", next = 49}})
 
 World.Dialogue[English][48] = Dialogue.new({
 	Text.new("Sure.",Varisa),
+	Text.new("I need you to help me find it.",Zoey,nil,function()
+		Story.set("Zoey_Errands_1",true)
+	end),
+	Text.new("Let me know when you have it.",Zoey),
 },1)
 
 World.Dialogue[English][49] = Dialogue.new({
 	Text.new("No.",Varisa),
+	Text.new("Okay.",Zoey),
+	Text.new("Hopefuly it turns up.",Zoey),
+	Text.new("...",Zoey),
 },1)
 
 World.Dialogue[English][50] = Dialogue.new({
-	Text.new("...",Varisa),
+	Text.new("I have it.",Varisa),
+	Text.new("That's wonderful.",Zoey,nil,function()
+		Story.set("Zoey_Errands_3")
+	end),
+	Text.new("Where was it?",Zoey),
+	Text.new("It was at Jami's house.",Varisa),
+	Text.new("Strange.",Zoey),
+	Text.new("...",Zoey),
 },1)
 
 -- Jami's Experiment
@@ -119,4 +136,8 @@ World.Dialogue[English][47] = Dialogue.new({
 	Text.new("No.",Varisa),
 	Text.new("Okay.",Jami),
 	Text.new("I'll see you around then.",Jami),
+},1)
+
+World.Dialogue[English][51] = Dialogue.new({
+	Text.new("You got it?",Jami),
 },1)
