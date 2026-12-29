@@ -105,7 +105,7 @@ end)
 Story.setBeat("Band_Practice",function(npc)
 	for i,v in pairs(World.Map[I + 2].npcs) do
 		if v.f == "Rachel" or v.f == "Tracey" then
-			v.i = 43
+			v.i = 5
 		end
 	end
 end)
