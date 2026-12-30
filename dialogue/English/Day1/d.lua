@@ -1,6 +1,6 @@
 -- Brian Flyers
 
-World.Dialogue[English][20] = Dialogue.new({
+World.Dialogue[English][38] = Dialogue.new({
 	Text.new("I didn't get your name...",Brian),
 	Text.new("It's Varisa.",Varisa),
 	Text.new("Like Marisa with a V.",Varisa),
@@ -14,9 +14,9 @@ World.Dialogue[English][20] = Dialogue.new({
 	Text.new("So, I need your help handing them out.",Brian),
 	Text.new("I'll pay you again if you like?",Brian),
 	Text.new("Hmm.",Varisa),
-},1,nil,{{text = "Sure.", next = 21},{text = "No, thank you.", next = 22}})
+},1,nil,{{text = "Sure.", next = 39},{text = "No, thank you.", next = 40}})
 
-World.Dialogue[English][21] = Dialogue.new({
+World.Dialogue[English][39] = Dialogue.new({
 	Text.new("Sure.",Varisa,nil,function()
 		Story.set("Brian_Flyer_1",true)
 	end),
@@ -25,20 +25,20 @@ World.Dialogue[English][21] = Dialogue.new({
 	Text.new("Thanks so much.",Brian),
 },1)
 
-World.Dialogue[English][22] = Dialogue.new({
+World.Dialogue[English][40] = Dialogue.new({
 	Text.new("No, thank you.",Varisa),
 	Text.new("Fair enough, you're a busy woman.",Brian),
 	Text.new("...",Brian),
 },1)
 
-World.Dialogue[English][23] = Dialogue.new({
+World.Dialogue[English][41] = Dialogue.new({
 	Text.new("Take this check.",Brian,nil,function()
 		Story.set("Brian_Flyer_3",true)
 	end),
 	Text.new("...",Brian),
 },1)
 
-World.Dialogue[English][24] = Dialogue.new({
+World.Dialogue[English][42] = Dialogue.new({
 	Text.new("Yo uh...",Brian),
 	Text.new("Uhh... Yeah?",Varisa),
 	Text.new("I need your help with something.",Brian),
@@ -50,11 +50,11 @@ World.Dialogue[English][24] = Dialogue.new({
 	Text.new("So, I need your help handing them out.",Brian),
 	Text.new("I'll pay you if you're intrested.",Brian),
 	Text.new("Hmm.",Varisa),
-},1,nil,{{text = "Sure.", next = 21},{text = "No, thank you.", next = 22}})
+},1,nil,{{text = "Sure.", next = 43},{text = "No, thank you.", next = 44}})
 
 -- Lassie Cooking
 
-World.Dialogue[English][25] = Dialogue.new({
+World.Dialogue[English][45] = Dialogue.new({
 	Text.new("Hey, Varisa.",Lassie),
 	Text.new("Hey.",Varisa),
 	Text.new("What are you baking?",Varisa),
@@ -62,10 +62,10 @@ World.Dialogue[English][25] = Dialogue.new({
 	Text.new("Are you all done with your band rehearsal?",Lassie),
 	Text.new("Yeah.",Varisa),
 	Text.new("Great, would you and Rachel help me?",Lassie),
-},1,nil,{{text = "Sure.", next = 26},{text = "No, thank you.", next = 27}})
+},1,nil,{{text = "Sure.", next = 46},{text = "No, thank you.", next = 48}})
 
 
-World.Dialogue[English][26] = Dialogue.new({
+World.Dialogue[English][46] = Dialogue.new({
 	Text.new("Sure.",Varisa),
 	Text.new("Wonderful.",Lassie,nil,function ()
 		Story.set("Lassie_Baking_1",true)
@@ -73,7 +73,7 @@ World.Dialogue[English][26] = Dialogue.new({
 	Text.new("I need you to get milk.",Lassie),
 },1)
 
-World.Dialogue[English][40] = Dialogue.new({
+World.Dialogue[English][47] = Dialogue.new({
 	Text.new("Thanks so much.",Lassie),
 	Text.new("No problem.",Varisa),
 	Text.new("Unlike a certain person.",Lassie),
@@ -86,13 +86,13 @@ World.Dialogue[English][40] = Dialogue.new({
 	Text.new("...",Lassie),
 },1)
 
-World.Dialogue[English][27] = Dialogue.new({
+World.Dialogue[English][48] = Dialogue.new({
 	Text.new("No, thank you.",Varisa),
 	Text.new("Well, at least Rachel can help.",Lassie),
 	Text.new("See you around.",Lassie),
 },1)
 
-World.Dialogue[English][41] = Dialogue.new({
+World.Dialogue[English][49] = Dialogue.new({
 	Text.new("Hey babe.",Rachel),
 	Text.new("I hope my mom isn't too mad at me.",Rachel),
 	Text.new("I'm not going to help.",Rachel),
@@ -105,7 +105,7 @@ World.Dialogue[English][41] = Dialogue.new({
 -- Wilkie Park
 -- Fredrick Park
 
-World.Dialogue[English][28] = Dialogue.new({
+World.Dialogue[English][50] = Dialogue.new({
 	Text.new("Hello Varisa.",Wilkie),
 	Text.new("Hello I guess.",Fredrick),
 	Text.new("Hello.",Varisa),

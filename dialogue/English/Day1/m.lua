@@ -54,38 +54,38 @@ World.Dialogue[English][5] = Dialogue.new({
 	Text.new("See you guys around.",Varisa),
 },1)
 
-World.Dialogue[English][6] = Dialogue.new({
+World.Dialogue[English][18] = Dialogue.new({
 	Text.new("Hey Ms. Drew.",Varisa),
 	Text.new("Oh, hi Varisa!",Zoey),
 	Text.new("How's it going?",Zoey),
 	Text.new("Nothing much..",Varisa, nil, function(npc)
 		if Story.get("Know_Gig") then
-			npc.i = 7
+			npc.i = 19
 		else
-			npc.i = 8
+			npc.i = 20
 		end
 	end),
 },1)
 
-World.Dialogue[English][7] = Dialogue.new({
+World.Dialogue[English][19] = Dialogue.new({
 	Text.new("Did Tracey already tell you about our next show?",Varisa),
 	Text.new("That's so cool! You guys are a real band now.",Zoey, nil, function(npc)
-		npc.i = 9
+		npc.i = 21
 	end),
 },1)
 
-World.Dialogue[English][8] = Dialogue.new({
+World.Dialogue[English][20] = Dialogue.new({
 	Text.new("Well, that's alright. You gotta have fun while you're not in college yet.",Zoey, nil, function(npc)
-		npc.i = 9
+		npc.i = 21
 	end),
 },1)
 
-World.Dialogue[English][9] = Dialogue.new({
+World.Dialogue[English][21] = Dialogue.new({
 	Text.new("Yeah hehe.",Varisa),
 },1)
 
 -- Brian Trash
-World.Dialogue[English][10] = Dialogue.new({
+World.Dialogue[English][22] = Dialogue.new({
 	Text.new("Yo uh...",Brian),
 	Text.new("Uhh... Yeah?",Varisa),
 	Text.new("I need your help with something.",Brian),
@@ -94,21 +94,21 @@ World.Dialogue[English][10] = Dialogue.new({
 	Text.new("I'll pay you if you're intrested. Don't ask any questions.",Brian),
 	Text.new("Hmm..(Seems kinda sketchy. I'd like some quick buck, though.)",Varisa),
 	
-},1,nil,{{text = "I guess.", next = 11},{text = "No, thank you.", next = 12}})
+},1,nil,{{text = "I guess.", next = 23},{text = "No, thank you.", next = 24}})
 
-World.Dialogue[English][11] = Dialogue.new({
+World.Dialogue[English][23] = Dialogue.new({
 	Text.new("I guess.",Varisa,nil,function()
 		Story.set("Brian_Trash_1",true)
 	end),
 	Text.new("Okay.",Brian),
 },1)
 
-World.Dialogue[English][12] = Dialogue.new({
+World.Dialogue[English][24] = Dialogue.new({
 	Text.new("No, thank you.",Varisa),
 	Text.new("Okay.",Brian),
 },1)
 
-World.Dialogue[English][13] = Dialogue.new({
+World.Dialogue[English][25] = Dialogue.new({
 	Text.new("Take this check.",Brian,nil,function()
 		Story.set("Brian_Trash_4",true)
 	end),
@@ -116,14 +116,14 @@ World.Dialogue[English][13] = Dialogue.new({
 },1)
 
 -- Fredrick Excersise
-World.Dialogue[English][14] = Dialogue.new({
+World.Dialogue[English][26] = Dialogue.new({
 	Text.new("What are you doing outside?",Varisa),
 	Text.new("None of your buisness!",Fredrick),
 	Text.new("Okay...",Varisa),
 	Text.new("I'm excersising.",Fredrick),
-},1,nil,{{text = "Can I join.", next = 15},{text = "Okay.", next = 16}})
+},1,nil,{{text = "Can I join.", next = 27},{text = "Okay.", next = 28}})
 
-World.Dialogue[English][15] = Dialogue.new({
+World.Dialogue[English][27] = Dialogue.new({
 	Text.new("Can I join.",Varisa,nil,function()
 		Story.set("Fredrick_Exercise_1",true)
 	end),
@@ -131,12 +131,12 @@ World.Dialogue[English][15] = Dialogue.new({
 	Text.new("Do a couple jumps with it.",Fredrick),
 },1)
 
-World.Dialogue[English][16] = Dialogue.new({
+World.Dialogue[English][28] = Dialogue.new({
 	Text.new("Okay.",Varisa),
 	Text.new("You don't have to stay.",Fredrick),
 },1)
 
-World.Dialogue[English][17] = Dialogue.new({
+World.Dialogue[English][29] = Dialogue.new({
 	Text.new("Was that good enough?",Varisa),
 	Text.new("Precicely.",Fredrick),
 	Text.new("Okay.",Varisa),
@@ -148,14 +148,14 @@ World.Dialogue[English][17] = Dialogue.new({
 },1)
 
 -- Sean / Ella park
-World.Dialogue[English][18] = Dialogue.new({
+World.Dialogue[English][30] = Dialogue.new({
 	Text.new("Go away.",Sean),
 	Text.new("We're busy.",Ella),
 	Text.new("...",Varisa),
 },1)
 
 -- Zach gardening
-World.Dialogue[English][19] = Dialogue.new({
+World.Dialogue[English][31] = Dialogue.new({
 	Text.new("Who are the flowers for?",Varisa),
 	Text.new("My wife loves these ones.",Zach),
 	Text.new("Cool.",Varisa),
@@ -163,9 +163,9 @@ World.Dialogue[English][19] = Dialogue.new({
 	Text.new("I need to get a flower pot.",Zach),
 	Text.new("I'm a mess right now, and I can't go inside muddy'.",Zach),
 	Text.new("I can hand you my keys?",Zach),
-},1,nil,{{text = "Sure.", next = 20},{text = "No thanks.", next = 22}})
+},1,nil,{{text = "Sure.", next = 32},{text = "No thanks.", next = 34}})
 
-World.Dialogue[English][20] = Dialogue.new({
+World.Dialogue[English][32] = Dialogue.new({
 	Text.new("Sure.",Varisa),
 	Text.new("Great, i'll wait here.",Zach,nil,function ()
 		-- Zach Quest
@@ -174,7 +174,7 @@ World.Dialogue[English][20] = Dialogue.new({
 	Text.new("...",Zach),
 },1)
 
-World.Dialogue[English][21] = Dialogue.new({
+World.Dialogue[English][33] = Dialogue.new({
 	Text.new("Here it is.",Varisa),
 	Text.new("Thank you so much.",Zach,nil,function ()
 		Story.set("Zach_Gardening_3",true)
@@ -189,14 +189,14 @@ World.Dialogue[English][21] = Dialogue.new({
 	Text.new("My pleasure.",Zach),
 },1)
 
-World.Dialogue[English][22] = Dialogue.new({
+World.Dialogue[English][34] = Dialogue.new({
 	Text.new("No thanks.",Varisa),
 	Text.new("No worries, I can always clean up.",Zach),
 	Text.new("...",Zach),
 },1)
 
 -- Jami's Package
-World.Dialogue[English][23] = Dialogue.new({
+World.Dialogue[English][35] = Dialogue.new({
 	Text.new("Hey.",Varisa),
 	Text.new("Hello.",Jami),
 	Text.new("Why are you just standing around?",Varisa),
@@ -224,12 +224,12 @@ World.Dialogue[English][23] = Dialogue.new({
 },1)
 
 -- News Broadcast
-World.Dialogue[English][24] = Dialogue.new({
+World.Dialogue[English][36] = Dialogue.new({
 	
 },1)
 
 -- Cooking Show
-World.Dialogue[English][25] = Dialogue.new({
+World.Dialogue[English][37] = Dialogue.new({
 	Text.new("Welcome back everyone.",TV_T),
 	Text.new("Today we're going to be watching as",TV_T),
 	Text.new("These four contestants bake pumpkin pie.",TV_T),

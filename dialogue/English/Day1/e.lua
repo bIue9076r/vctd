@@ -1,6 +1,6 @@
 -- Karina's walk
 
-World.Dialogue[English][29] = Dialogue.new({
+World.Dialogue[English][51] = Dialogue.new({
 	Text.new("Hello?",Karina),
 	Text.new("Can I help you?",Karina),
 	Text.new("I'm just walking around.",Varisa),
@@ -17,7 +17,7 @@ World.Dialogue[English][29] = Dialogue.new({
 
 -- Ella Stargazing
 
-World.Dialogue[English][29] = Dialogue.new({
+World.Dialogue[English][52] = Dialogue.new({
 	Text.new("Don't fucking touch the telescope!",Jami),
 	Text.new("I'm not.",Ella),
 	Text.new("Yes you are!",Jami),
@@ -45,6 +45,6 @@ World.Dialogue[English][29] = Dialogue.new({
 
 -- Late Night TV
 
-World.Dialogue[English][30] = Dialogue.new({
+World.Dialogue[English][53] = Dialogue.new({
 	
 },1)

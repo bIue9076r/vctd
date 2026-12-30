@@ -1,6 +1,6 @@
 -- Mollie Park
 
-World.Dialogue[English][31] = Dialogue.new({
+World.Dialogue[English][54] = Dialogue.new({
 	Text.new("What is it?",Mollie),
 	Text.new("Why can't you just enjoy your summer?",Mollie),
 	Text.new("What are you doing at the playground then?",Varisa),
@@ -17,9 +17,9 @@ World.Dialogue[English][31] = Dialogue.new({
 	Text.new("He dumped me to go date my best friend.",Mollie),
 	Text.new("That bitch...",Mollie),
 	Text.new("Wait, You could help me get payback.",Mollie),
-},1,nil,{{text = "I guess.", next = 32},{text = "No.", next = 33}})
+},1,nil,{{text = "I guess.", next = 55},{text = "No.", next = 56}})
 
-World.Dialogue[English][32] = Dialogue.new({
+World.Dialogue[English][55] = Dialogue.new({
 	Text.new("I guess.",Varisa),
 	Text.new("Wonderful.",Mollie),
 	Text.new("Alright, I want you to make them miserable.",Mollie),
@@ -40,13 +40,13 @@ World.Dialogue[English][32] = Dialogue.new({
 	Text.new("You done, twerp?",Mollie),
 },1)
 
-World.Dialogue[English][33] = Dialogue.new({
+World.Dialogue[English][56] = Dialogue.new({
 	Text.new("No.",Varisa),
 	Text.new("Suit yourself, twerp.",Mollie),
 	Text.new("...",Mollie),
 },1)
 
-World.Dialogue[English][34] = Dialogue.new({
+World.Dialogue[English][57] = Dialogue.new({
 	Text.new("What?",Mollie),
 	Text.new("Why can't you just enjoy your summer?",Mollie),
 	Text.new("What are you doing at the playground then?",Varisa),
@@ -56,24 +56,40 @@ World.Dialogue[English][34] = Dialogue.new({
 	Text.new("...",Mollie),
 },1)
 
+World.Dialogue[English][58] = Dialogue.new({
+	Text.new("...",Mollie),
+},1)
+
 -- Lassie Baking
 
-World.Dialogue[English][35] = Dialogue.new({
+World.Dialogue[English][59] = Dialogue.new({
+	Text.new("...",Varisa),
+},1)
+
+World.Dialogue[English][60] = Dialogue.new({
+	Text.new("...",Varisa),
+},1)
+
+World.Dialogue[English][61] = Dialogue.new({
+	Text.new("...",Varisa),
+},1)
+
+World.Dialogue[English][62] = Dialogue.new({
 	Text.new("...",Varisa),
 },1)
 
 -- Zoey's Package
 
-World.Dialogue[English][36] = Dialogue.new({
+World.Dialogue[English][63] = Dialogue.new({
 	Text.new("Hey Varisa.",Zoey),
 	Text.new("Hey.",Varisa),
 	Text.new("I ordered something of a catalog.",Zoey),
 	Text.new("I checked with them",Zoey),
 	Text.new("And they said its been delivered.",Zoey),
 	Text.new("So can I ask for a favor?",Zoey),
-},1,nil,{{text = "Sure.", next = 48},{text = "No.", next = 49}})
+},1,nil,{{text = "Sure.", next = 64},{text = "No.", next = 65}})
 
-World.Dialogue[English][48] = Dialogue.new({
+World.Dialogue[English][64] = Dialogue.new({
 	Text.new("Sure.",Varisa),
 	Text.new("I need you to help me find it.",Zoey,nil,function()
 		Story.set("Zoey_Errands_1",true)
@@ -81,14 +97,14 @@ World.Dialogue[English][48] = Dialogue.new({
 	Text.new("Let me know when you have it.",Zoey),
 },1)
 
-World.Dialogue[English][49] = Dialogue.new({
+World.Dialogue[English][65] = Dialogue.new({
 	Text.new("No.",Varisa),
 	Text.new("Okay.",Zoey),
 	Text.new("Hopefuly it turns up.",Zoey),
 	Text.new("...",Zoey),
 },1)
 
-World.Dialogue[English][50] = Dialogue.new({
+World.Dialogue[English][66] = Dialogue.new({
 	Text.new("I have it.",Varisa),
 	Text.new("That's wonderful.",Zoey,nil,function()
 		Story.set("Zoey_Errands_3")
@@ -101,43 +117,43 @@ World.Dialogue[English][50] = Dialogue.new({
 
 -- Jami's Experiment
 
-World.Dialogue[English][37] = Dialogue.new({
+World.Dialogue[English][67] = Dialogue.new({
 	Text.new("Who's package is that?",Jami),
 	Text.new("I have no idea.",Varisa, nil, function(npc)
-		npc.i = 45
+		npc.i = 70
 	end),
 },1)
 
-World.Dialogue[English][43] = Dialogue.new({
+World.Dialogue[English][68] = Dialogue.new({
 	Text.new("Who's package is that?",Jami),
 	Text.new("It's Zoey's package.",Varisa, nil, function(npc)
-		npc.i = 45
+		npc.i = 70
 	end),
 },1)
 
-World.Dialogue[English][44] = Dialogue.new({
+World.Dialogue[English][69] = Dialogue.new({
 	Text.new("Who's package was that?",Jami),
 	Text.new("It's Zoey's package.",Varisa, nil, function(npc)
-		npc.i = 45
+		npc.i = 70
 	end),
 },1)
 
-World.Dialogue[English][45] = Dialogue.new({
+World.Dialogue[English][70] = Dialogue.new({
 	Text.new("Anyways,",Jami),
 	Text.new("Do you want to help me with an experiment?",Jami),
-},1,nil,{{text = "Sure.", next = 46},{text = "No.", next = 47}})
+},1,nil,{{text = "Sure.", next = 71},{text = "No.", next = 72}})
 
-World.Dialogue[English][46] = Dialogue.new({
+World.Dialogue[English][71] = Dialogue.new({
 	Text.new("Sure.",Varisa),
 	Text.new("Wonderful.",Jami),
 },1)
 
-World.Dialogue[English][47] = Dialogue.new({
+World.Dialogue[English][72] = Dialogue.new({
 	Text.new("No.",Varisa),
 	Text.new("Okay.",Jami),
 	Text.new("I'll see you around then.",Jami),
 },1)
 
-World.Dialogue[English][51] = Dialogue.new({
+World.Dialogue[English][73] = Dialogue.new({
 	Text.new("You got it?",Jami),
 },1)
