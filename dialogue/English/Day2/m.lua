@@ -63,7 +63,10 @@ World.Dialogue[English][58] = Dialogue.new({
 -- Lassie Baking
 
 World.Dialogue[English][59] = Dialogue.new({
-	Text.new("...",Varisa),
+	Text.new("Hey, Varisa.",Lassie),
+	Text.new("Hey.",Varisa),
+	Text.new("It turns out I had a lot more ingredients.",Lassie),
+	Text.new("What better way to get rid of them by baking.",Lassie),
 },1)
 
 World.Dialogue[English][60] = Dialogue.new({
