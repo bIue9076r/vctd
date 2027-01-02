@@ -73,6 +73,6 @@ World.Map[3]:addWall(Box.new(8,1.9,0.1,2.2,1,1,function()
 	setPlr(20.5,Plr.y)
 end))
 
-World.Map[3]:addNpc(Npc.new(13,6.5,Zoey,2,0,function()
+World.Map[3]:addNpc(Npc.new(13,6.5,Zoey,18,0,function()
 	
 end,"Zoey"))
